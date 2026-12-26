@@ -1,0 +1,19 @@
+# Conexao no PostgreSQL
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]>=3.2,<4.0
+
+# Conexao no MongoDB
+pymongo>=4.10,<5.0
+
+# Modelos intermediarios e validacao
+pydantic>=2.10,<3.0
+
+# Analise do esquema relacional
+networkx>=3.4,<4.0
+
+# Configuracao por variaveis de ambiente
+python-dotenv>=1.0,<2.0
+
+# Testes e qualidade de codigo
+pytest>=8.0,<10.0
+pytest-cov>=6.0,<8.0

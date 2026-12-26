@@ -1,0 +1,10 @@
+# PostgreSQL - banco de origem
+POSTGRES_DB=source_db
+POSTGRES_USER=migrator
+POSTGRES_PASSWORD=troque_esta_senha
+POSTGRES_PORT=5432
+
+# MongoDB - banco de destino
+MONGO_ROOT_USERNAME=migrator
+MONGO_ROOT_PASSWORD=troque_esta_senha_tambem
+MONGO_PORT=27017
